@@ -19,3 +19,4 @@ To write a Python program that defines a function which accepts two values and r
 
 
 ## Result
+Thus the Given Program is Successfully Done
